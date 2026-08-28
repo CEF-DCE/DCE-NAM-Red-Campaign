@@ -1,5 +1,6 @@
 # DCE-NAM-Red-Campaign
 DCS World DCE Vietnam war on the Red Side Campaign
+
 NAM 1965-74 - This is a semi-historical campaign meant to represent a certain vision of the Vietnam War. This is the North Vietnamese version of the campaign, which promises to be difficult against the US armada. Aircraft and weaponry will evolve throughout this campaign, as will the authorized targets for the US.
 
 Download : See the Release section to the right.
@@ -11,10 +12,15 @@ Le lien de chargement se trouve à droite.
 
 Using Mbot Dynamic Campaign Engine modified by Miguel21, fly in an immersive dynamic system which will record your destructions and losses. Each mission will be different with CAP, Intercept, sweep. Please read the PDF file to install and play this campaign.
 Use the DCE_Manager to install and choose which squadron you will fly for : New concept with one Campaign and the possibility to clone it to fly with one of the many aircrafts provided : some are active and will fly in the campaign as AI but others will wait for you to activate them ...
+
 New ScriptMods with many improvements and bug fixes (see PDF included)
+
 You can play this campaign in MP
-If you have questions or if you want to find more campaigns look here  : "https://forum.dcs.world/topic/162712-dce-campaigns/"
+
+If you have questions or if you want to find more campaigns look here  : "https://forum.dcs.world/topic/162712-dce-campaigns/" or Discord : https://discord.gg/hSbbHYN8en
+
 A DCE tutorial in french but with English subtitles can be found here : "https://www.youtube.com/watch?v=h0G52pcuzp0"
+
 Unlike most previous campaigns, NAM relies heavily on a large number of mods, allowing for greater immersion. The contribution of mods like Tete VWV's is invaluable, and the campaign is heavily reliant on it... thank you to him for adding all these essential elements. I also want to acknowledge the other creators and hope that future DCS updates don't break all of this. That's the risk you run when using so many mods...????
 
 Here is a list of Mods used in this campaign (flyable planes or not) :
